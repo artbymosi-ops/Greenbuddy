@@ -1,0 +1,17 @@
+[
+  {
+    "level": 3,
+    "code": "MRP-5",
+    "description": "5% zľava"
+  },
+  {
+    "level": 7,
+    "code": "MRP-10",
+    "description": "10% zľava"
+  },
+  {
+    "level": 14,
+    "code": "MRP-15",
+    "description": "15% zľava"
+  }
+]

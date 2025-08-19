@@ -1,0 +1,9 @@
+{
+  "spawn_threshold_cleanliness": 55,
+  "spawn_chance": 0.02,
+  "wind_pulse_chance": 0.03,
+  "water_gain": 20,
+  "fertilize_gain": 15,
+  "spray_clean_gain": 10,
+  "pest_tap_reward_xp": 2
+}

@@ -1,0 +1,18 @@
+{
+  "btn_water": {
+    "sk": "Zaliať",
+    "de": "Gießen"
+  },
+  "btn_fertilize": {
+    "sk": "Hnojiť",
+    "de": "Düngen"
+  },
+  "btn_spray": {
+    "sk": "Postrek",
+    "de": "Sprühen"
+  },
+  "hud_pests": {
+    "sk": "Škodcovia",
+    "de": "Schädlinge"
+  }
+}
